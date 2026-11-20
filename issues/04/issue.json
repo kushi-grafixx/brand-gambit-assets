@@ -1,0 +1,54 @@
+{
+  "issue_no": "04",
+  "send_date": "Saturday, 21 Nov 2026",
+  "subject": "₹367 Cr from talking to strangers.",
+  "preview_text": "The Bengaluru app whose most important product is the part you never see.",
+  "headline": "₹367 Cr from talking to strangers.",
+  "intro_note": "",
+  "cover_alt": "₹367 Cr in FY26 revenue, company-reported, for FRND, a Bengaluru app where people talk to strangers.",
+  "lead_before_diagram": [
+    "FRND is a Bengaluru app where people talk to people they've never met. Voice rooms, radio, social games. You buy virtual coins and spend them inside the app. It makes a large part of its money from those in-app purchases, not from ads.",
+    "Its FY26 numbers came out this week. Revenue rose 88% to ₹367 Cr, from ₹195 Cr. Net profit went from ₹2 Cr to ₹19.27 Cr, and the company says this is its third profitable year in a row. These are FRND's own figures from its results announcement, not filings.",
+    "Now think about the ask. Pay real money to spend time with a voice. No face, no reviews of the person on the other end, no shop you can walk back into. On paper, that's a hard thing to sell.",
+    "Every user walks in with three questions, whether they say them out loud or not."
+  ],
+  "diagram_alt": "Three questions a user has before paying on FRND, mapped to what the company says its AI and moderation tools look for: Is this person real? Fraudulent accounts. Will this turn nasty? Abusive behaviour. Is my money safe? Suspicious payment activity.",
+  "lead_after_diagram": [
+    "Now look at where FRND's money went. ₹153 Cr on ads and marketing, up from ₹84 Cr. ₹136 Cr paid out to the creators who host the rooms. And close to ₹5 Cr into AI and moderation tools built to spot abusive behaviour, fraudulent accounts and suspicious payment activity.",
+    "That last line is the smallest number in the announcement. I'd argue it's the one that decides whether anyone comes back. Ads can buy an install. They can't make a room full of strangers feel safe enough to pay in. FRND says about 4.5 million people use the app each month, for around 30 minutes a day. People don't give strangers half an hour a day unless the room feels safe.",
+    "Most of that work is invisible. Users never see the fake account that didn't get in or the payment that got flagged. They just notice, without thinking about it, that nothing bad happened. From the customer's side, that's what trust looks like: problems that never show up."
+  ],
+  "section_title": "What this means for your brand",
+  "section_intro": "Most founders put the brand budget where customers can see it: the logo, the campaign, the launch. That gets someone to try you once. Whether they pay a second time depends on the work behind the screen. Three things worth doing this week:",
+  "steps": [
+    {"title": "List what could go wrong.", "body": "Not in general. The three things a customer worries about the first time they pay you. A fake seller, a late delivery, a refund that never comes."},
+    {"title": "Name who stops each one.", "body": "For every worry, write down the person, tool or policy that prevents it. If the answer is \"we'd handle it if it happened\", that's a gap, not a system."},
+    {"title": "Put the two budgets side by side.", "body": "What you spend on being noticed next to what you spend on being safe. They don't need to be equal. You need to know the ratio and be able to defend it."}
+  ],
+  "closer": "Ads buy the first visit. Safety buys the second.",
+  "lead_sources": [
+    {"name": "Lapaas Voice, 16 Nov 2026", "url": "https://lapaasvoice.com/frnd-nearly-doubles-fy26-revenue-to-%E2%82%B9367-crore-as-net-profit-jumps-nearly-10-times/"},
+    {"name": "NewsBytes, 16 Nov 2026", "url": "https://www.newsbytesapp.com/news/business/frnd-posts-88-revenue-growth-to-rs367cr-driven-by-monetization/tldr"}
+  ],
+  "short_takes": [
+    {
+      "stat": "0%",
+      "name": "finny.club, Bengaluru",
+      "body": "finny.club wants salaried families to hand an AI their whole financial picture. The 2024 startup just raised ₹5.3 Cr in an angel round, with Juspay founder Ramanathan RV among the backers. Its pitch leads with limits: a SEBI-registered investment adviser, fee-only, zero commission on investments, data pulled through India's Account Aggregator framework with user consent. When you're new, a checkable promise about what you won't do beats any claim about how good you are.",
+      "source_name": "Indian Startup Times",
+      "source_url": "https://www.indianstartuptimes.com/?p=30258"
+    },
+    {
+      "stat": "₹32 Cr",
+      "name": "Desible.ai, Bengaluru",
+      "body": "Founded in 2025 by Uttam Tiwari and Omkar Raikar, Desible.ai raised ₹32 Cr led by Prime Venture Partners. Its AI handles customer conversations for banks, NBFCs and insurers, more than 10 million a month by its own count. The detail worth stealing: consent, disclosures and hand-offs to a human follow fixed rules, with an auditable record. The customer never sees the vendor, only the bank's name. Every word the AI says is charged to that brand.",
+      "source_name": "Lapaas Voice",
+      "source_url": "https://lapaasvoice.com/bengalurus-desible-ai-raises-%e2%82%b932-crore-to-scale-ai-workflows-for-bfsi-sector/"
+    }
+  ],
+  "question": "What's one thing you do to keep customers safe that they'll never see? Hit reply and tell me. I read every one.",
+  "studio_line": "If your brand spends everything on being noticed and nothing on being believed, that's the work I do at Kushi Grafixx.",
+  "signoff_name": "Kushi",
+  "signoff_title": "Brand designer, Kushi Grafixx",
+  "pack_note": "Last issue: not found in beehiiv as published. Did it go out? (Newest published post is Issue 02, 5 Nov.)"
+}
